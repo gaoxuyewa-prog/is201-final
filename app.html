@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-pop Campaign Builder</title>
+  <link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+  <main class="reasons">
+    <a href="scratch.html">Back to K-pop Fashion Marketing</a>
+    <h1>K-pop Campaign Builder</h1>
+
+    <form id="campaign-form">
+      <p>
+        <label for="goal">Marketing goal</label><br>
+        <select id="goal">
+          <option value="awareness">Reach new audiences</option>
+          <option value="interest">Build interest in a product</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="style">Idol style</label><br>
+        <select id="style">
+          <option value="streetwear">Streetwear</option>
+          <option value="tailoring">Classic tailoring</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="channel">Promotional channel</label><br>
+        <select id="channel">
+          <option value="reel">Instagram Reel</option>
+          <option value="youtube">YouTube behind-the-scenes video</option>
+        </select>
+      </p>
+
+      <button type="submit">Build My Campaign</button>
+    </form>
+
+    <div id="campaign-result" aria-live="polite"></div>
+  </main>
+
+  <script>
+    const goals = {
+      awareness: "Introduce the brand in the opening shot and track reach among non-followers.",
+      interest: "Show one featured item up close and track clicks to its product page."
+    };
+
+    const looks = {
+      streetwear: "Style the idol in a relaxed jacket and everyday denim.",
+      tailoring: "Style the idol in a tailored blazer with a simple accessory."
+    };
+
+    const channels = {
+      reel: "Film a short outfit reveal and show the finished look early.",
+      youtube: "Follow the idol as they get ready and explain why they chose each piece."
+    };
+
+    document.getElementById("campaign-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const goal = document.getElementById("goal").value;
+      const style = document.getElementById("style").value;
+      const channel = document.getElementById("channel").value;
+      const result = document.getElementById("campaign-result");
+
+      result.innerHTML = `
+        <h2>Your Campaign Plan</h2>
+        <p><strong>Look:</strong> ${looks[style]}</p>
+        <p><strong>Content:</strong> ${channels[channel]}</p>
+        <p><strong>Goal and measurement:</strong> ${goals[goal]}</p>
+      `;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  background-color: #f7f1ea;
+  color: #302629;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  color: #642c3d;
+  font-family: Georgia, serif;
+}
+
+.intro,
+.page-links,
+.reasons {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 20px;
+}
+
+.intro {
+  border-bottom: 2px solid #642c3d;
+}
+
+.page-links a {
+  color: #642c3d;
+  font-weight: bold;
+}
+
+.reasons {
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+
+.reasons ol > li {
+  margin-bottom: 16px;
+}
+.feature-photo {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 20px auto 0;
+  border-radius: 12px;
+}
+#marketing-reasons:target {
+  outline: 2px solid #642c3d;
+  background-color: #fff8ee;
+}
+.page-links .jump-button {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #642c3d;
+  color: #ffffff;
+  text-decoration: none;
+}
+.video-section {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 20px;
+}
+
+.video-section iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 12px;
+}
+.tableau-section {
+  max-width: 920px;;
+  margin: 24px auto;
+  padding: 20px;
+}
+
+.tableau-frame {
+  position: relative;
+  height: 790px;
+}
+
+.tableau-frame iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 133.333%;
+  height: 1050px;
+  border: 0;
+  transform: scale(0.75);
+  transform-origin: top left;
+}
